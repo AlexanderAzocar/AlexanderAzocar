@@ -1,6 +1,6 @@
 # Construyo productos de IA cuyo trabajo se puede comprobar
 
-AI Engineer y desarrollador full-stack (TypeScript, Python) en [CodeCarvers](https://www.codecarvers.dev). Trabajo con agentes de IA y con MCP, el estándar que conecta a los asistentes de IA con otras herramientas.
+AI Engineer y desarrollador full-stack en [CodeCarvers](https://www.codecarvers.dev). Trabajo con agentes de IA y con MCP, el estándar que conecta a los asistentes de IA con otras herramientas.
 
 [LinkedIn](https://www.linkedin.com/in/alexander-azocar) · [Correo](mailto:alexander27azocar@gmail.com) · [English](https://github.com/AlexanderAzocar)
 
